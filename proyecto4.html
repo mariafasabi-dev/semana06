@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Telemedicina</title>
+</head>
+
+<body>
+
+<h2>Registro de Pacientes</h2>
+
+<form>
+
+<fieldset>
+<legend>Datos Personales</legend>
+
+Nombre:<br>
+<input type="text"><br><br>
+
+Fecha de nacimiento:<br>
+<input type="date"><br><br>
+
+DNI:<br>
+<input type="text" pattern="[0-9]{8}" required><br><br>
+
+</fieldset>
+
+<br>
+
+<fieldset>
+<legend>Historial Médico</legend>
+
+<textarea rows="5" cols="30"></textarea>
+
+</fieldset>
+
+<br>
+
+<fieldset>
+<legend>Documentación</legend>
+
+Teléfono de emergencia:<br>
+<input type="tel"><br><br>
+
+</fieldset>
+
+<br>
+
+<input type="submit" value="Registrar">
+
+</form>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Evaluación Laboral</title>
+</head>
+
+<body>
+
+<h2>Evaluación de Desempeño</h2>
+
+<form>
+
+<label>Nombre del empleado:</label><br>
+<input type="text"><br><br>
+
+<label>Puntaje:</label><br>
+<input type="range" min="1" max="10"><br><br>
+
+<label>Nivel de satisfacción:</label><br>
+
+<input type="radio" name="nivel"> Excelente
+<input type="radio" name="nivel"> Bueno
+<input type="radio" name="nivel"> Regular
+
+<br><br>
+
+<label>Departamento:</label><br>
+
+<input list="departamentos">
+
+<datalist id="departamentos">
+<option value="Lima">
+<option value="Arequipa">
+<option value="Piura">
+<option value="Loreto">
+</datalist>
+
+<br><br>
+
+<label>Comentarios:</label><br>
+
+<textarea maxlength="200"></textarea>
+
+<br><br>
+
+<input type="submit" value="Guardar">
+
+</form>
+
+</body>
+</html>
